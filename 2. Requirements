@@ -3,9 +3,9 @@ FR01: [BRIEF] This system will allow students to book support appointments.
 
 FR02: [BRIEF] The system shall allow students to select the support category they need.
 
-FR03: [CANDIDATE] The system shall allow students to reschedule or cancel appointments.
+FR03: [BRIEF] The system shall manage staff availability.
 
-FR04: [CANDIDATE] The system will send a reminder to both students and support staff prior to the appointment.
+FR04: [CANDIDATE] The system shall allow students to reschedule or cancel appointments.
 
 FR05: [CANDIDATE] The system shall notify a student if the appointment booking is unsuccessful.
 
@@ -19,13 +19,13 @@ FR09: [CANDIDATE] The system will notify the student if their appointment is can
 
 FR10: [CANDIDATE] The system will remove already-booked appointment slots.
 
-FR11: [BRIEF] The system shall manage staff availability.
- 
+FR11: [CANDIDATE] The system will allow support staff to block off specific times, days or weeks. 
+
 FR12: [CANDIDATE] The system will let admins to manage all accounts and permissions.
 
 FR13: [CANDIDATE] The system will enable the booked staff member to record if a student attends or doesn't attend
 
-FR14: [BRIEF] The system will allow support staff to block off specific times, days or weeks.
+FR14: [CANDIDATE] The system will send a reminder to both students and support staff prior to the appointment.
 
 FR15: [CANDIDATE] The system will require all users to authenticate based on the colleges sign-in system.
 
@@ -35,13 +35,13 @@ FR17: [CANDIDATE] The system shall allow students to input a reason for booking 
 
 NFR01: [CANDIDATE] The system will conform to industry WCAG 2.1 accessibility standards.
 
-NFR02: [CANDIDATE] System will have load times under 2 seconds.
+NFR02: [CANDIDATE] The system will have load times under 2 seconds.
 
 NFR03: [CANDIDATE] The system should have accurate appointment information.
 
 NFR04: [CANDIDATE] Maintenance for the system may only occur outside of academic hours e.g. 00:00 - 05:00.
 
-NFR05: [CANDIDATE] A first-time student should be able to find and book an available appointment without guidance.
+NFR05: [BRIEF] A first-time student should be able to find and book an available appointment without guidance.
 
 NFR06: [CANDIDATE] The system will follow rigid design patterns to guarantee easy usability for students
 
