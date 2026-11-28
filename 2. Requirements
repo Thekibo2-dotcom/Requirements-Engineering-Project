@@ -64,9 +64,13 @@ I also found that I could not confirm all of the stakeholders, whether year head
 I also do not know whether there should be a set amount of time before stduents or support staff can make a cancellation e.g. 24 hours before. FR03, FR19
 
 
-
+** Defining exact stakeholder confirmation criteria for cancellation lead times (**FR14**), reminder timings (**FR16**), and role-based access permissions (*
 
 
 conflicts, assumptions and improvements - 
 
-conflicts - 
+conflicts I have encountered - Restricting appointment visibility to students and support staff exclusively could cause problems within the college if admin or yearheads require access.
+assumptions I have made - The systme will integrate with the colleges current authentication system.
+improvements I could make - Discovering exact criteria for my candidate requirements, such as how many reminders to send, how long before an appointment can someone cancel.
+
+Prioritisation - 
