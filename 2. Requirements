@@ -69,5 +69,5 @@ conflicts, assumptions and improvements -
 
 conflicts I have encountered - Restricting appointment visibility to students and support staff exclusively could cause problems within the college if admin or yearheads require access. FR06
 assumptions I have made - The systme will integrate with the colleges current authentication system. FR15
-improvements I could make - Discovering exact criteria for my candidate requirements, such as how many reminders to send, how long before an appointment can someone cancel. FR04, FR09.
+improvements I could make - Discovering exact criteria for my candidate requirements, such as how many reminders to send, how long before an appointment can someone cancel. FR04, FR09, FR14.
 
