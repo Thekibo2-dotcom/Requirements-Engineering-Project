@@ -1,11 +1,14 @@
 Prioritisation -
 Req ID - 
 
-FR01, FR02, FR06, FR07, FR11 - must - entails booking, category selection, requesting a specific support staff, availability, cancellation - cannot make the system without these
 
-FR05, FR10, FR14, FR15, NFR01, NFR05 - should - important for accuracy, privacy, accessibility and usability. While not absolutely essential, this is very important
+Prioritisation - 
 
-FR04, FR13, FR16, FR17, FR18, FR19 - optional extras like recording attendance, discouraging 'no-shows' 
+MUST --> FR01, FR02, FR03, FR04, FR06, FR11 - must - entails booking, category selection, availability, cancellation - cannot make the system without these
+
+SHOULD --> FR05, FR10, FR14, FR15, NFR01, NFR05 - should - important for functionality, accuracy, privacy, accessibility and usability. Important for reschedulling, notifications.
+
+COULD --> FR07, FR13, FR16, FR17 - optional extras like requesting a specific support staff member, recording attendance, discouraging 'no-shows', viewing past appointments, inputting a reason for booking.
 
 -----------------------------------------------------
 
