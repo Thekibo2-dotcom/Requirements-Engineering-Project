@@ -54,8 +54,7 @@ NFR06: [CANDIDATE] The system will follow rigid design patterns to guarantee eas
 
 Requirements notes -
 
-Ambiguity and missing information
-
+Ambiguity and missing information - 
 While making my list of requirements, 
 I found I lacked information on whether the booking system should integrate with the colleges own ecosystem - FR15
 
