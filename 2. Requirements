@@ -17,7 +17,7 @@ FR08: [CANDIDATE] The system will notify both the student and staff member on ev
 
 FR09: [CANDIDATE] The system will notify the student if their appointment is cancelled.
 
-FR10: [CANDIDATE?] The system will remove already-booked appointment slots.
+FR10: [CANDIDATE] The system will remove already-booked appointment slots.
 
 FR11: [BRIEF] The system shall manage staff availability.
  
@@ -31,7 +31,7 @@ FR15: [CANDIDATE] The system will require all users to authenticate based on the
 
 FR16: [CANDIDATE] The system should allow students to view previous and upcoming appointments.
 
-FR17: [CANDIDATE?] The system shall allow students to input a reason for booking the appointment.
+FR17: [CANDIDATE] The system shall allow students to input a reason for booking the appointment.
 
 NFR01: [CANDIDATE] The system will conform to industry WCAG 2.1 accessibility standards.
 
@@ -39,7 +39,7 @@ NFR02: [CANDIDATE] System will have load times under 2 seconds.
 
 NFR03: [CANDIDATE] The system should have accurate appointment information.
 
-NFR04: [CANDIDATE?] Maintenance for the system may only occur outside of academic hours e.g. 00:00 - 05:00.
+NFR04: [CANDIDATE] Maintenance for the system may only occur outside of academic hours e.g. 00:00 - 05:00.
 
 NFR05: [CANDIDATE] A first-time student should be able to find and book an available appointment without guidance.
 
